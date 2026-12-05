@@ -232,3 +232,4 @@ int main(){
  }
  printf("tested=%d negzero_acc=%d pad_acc=%d trail_acc=%d\n",tested,acc_negzero,acc_pad,acc_trail);return 0;}
 ```
+
