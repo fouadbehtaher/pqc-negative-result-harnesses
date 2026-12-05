@@ -1,0 +1,12 @@
+pqclean  coeff0=unmodified enc_return=0
+pqclean  coeff0=3328 enc_return=0
+pqclean  coeff0=3329 enc_return=0
+pqclean  coeff0=4095 enc_return=0
+liboqs   coeff0=unmodified enc_return=0
+liboqs   coeff0=3328 enc_return=0
+liboqs   coeff0=3329 enc_return=-1
+liboqs   coeff0=4095 enc_return=-1
+go       coeff0=unmodified accepted
+go       coeff0=3328 accepted
+go       coeff0=3329 rejected: mlkem: invalid polynomial encoding
+go       coeff0=4095 rejected: mlkem: invalid polynomial encoding
