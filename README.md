@@ -32,11 +32,6 @@ Six files, written on 3 December 2026, recovered from the author's Drive folder 
 | harnesses_young_js.md | 6,958 | d4ec1cc8196949084df93bc92228d0c1effc8199183cb67683cda80585808029 | Go ML-KEM-768 implicit-rejection oracle, `@noble/post-quantum` + `mlkem` differential against it (`js/t.mjs`), noble Falcon differential, ML-DSA and signing checks |
 | harnesses_python_pqc.md | 1,937 | 6f621ce3e9eff3e7411f561d44dae35ce3c017208df71d7235b565c4b8cb21dd | kyber-py 1.2.0 against the Go ML-KEM oracle (`kp.py`), dilithium-py checks (`dp.py`) |
 
-One byte-level note: the copy of `harnesses_pqclean_circl.md` in this repository is 10,469 bytes, sha256
-006ce93b9bc7950550680e77cdf16c0996ac6a474d727720725238336121c233, one trailing newline shorter than the original
-10,470 bytes above, because the GitHub web editor drops a final blank line. The tarball in the deposit carries the
-original bytes and the hash in the table.
-
 Each block inside a file is a separate source file, headed by the path it ran from and a one-line run
 instruction. Together these cover the CIRCL and PQClean malformed-input sweeps, the PQClean coverage driver,
 the oqs-provider and TLS harnesses, the Rust, Python and JavaScript lanes, and the dudect-style timing test.
