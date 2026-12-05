@@ -1,0 +1,4 @@
+/tmp/pqclean.out: 189 results, 0 disagree with the reference
+/tmp/liboqs.out: 189 results, 0 disagree with the reference
+/tmp/go.out: 189 results, 0 disagree with the reference
+cases: 189, distinct reference shared secrets: 189
