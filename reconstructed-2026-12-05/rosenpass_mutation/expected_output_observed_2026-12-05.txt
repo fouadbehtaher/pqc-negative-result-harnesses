@@ -1,0 +1,11 @@
+# Observed 2026-12-05 on rosenpass e8356f657b0b2ba570dd8519e56428c7098325c7, rustc 1.100.1, release build, 1 vCPU.
+# Run in pieces (MUT_STAGES) to fit a 2-minute tool limit; every message of both versions was run once.
+[V02] EmptyData len=64   mutants=64 accepted=16 rejected=48 panics=0 genuine_recovered=48 stalled=16 equal_keys=48
+[V02] InitConf  len=176  mutants=176 accepted=16 rejected=160 panics=0 genuine_recovered=157 stalled=19 equal_keys=157
+[V02] InitHello len=1092 mutants=1092 accepted=16 rejected=1076 panics=0 genuine_recovered=1092 stalled=0 equal_keys=1092
+[V02] RespHello len=1132 mutants=1132 accepted=16 rejected=1116 panics=0 genuine_recovered=1097 stalled=35 equal_keys=1097
+[V03] EmptyData len=64   mutants=64 accepted=16 rejected=48 panics=0 genuine_recovered=48 stalled=16 equal_keys=48
+[V03] InitConf  len=176  mutants=176 accepted=16 rejected=160 panics=0 genuine_recovered=157 stalled=19 equal_keys=157
+[V03] InitHello len=1092 mutants=1092 accepted=16 rejected=1076 panics=0 genuine_recovered=1092 stalled=0 equal_keys=1092
+[V03] RespHello len=1132 mutants=1132 accepted=16 rejected=1116 panics=0 genuine_recovered=1097 stalled=35 equal_keys=1097
+# V02 total 2464 mutants, V03 total 2464 mutants (1092+1132+176+64 each)
